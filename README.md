@@ -1,9 +1,9 @@
 ## Hi, my name is Zoya 👋
 
 💻 Enrolled as a Computer Science and Immersive Media Design Dual Degree at University of Maryland: College Park <br>
-📝 I enjoy studying Data Science, Computer Vision, Machine Learning, Human Computer Interaction, and Digital Media! <br>
-🎨 I'm a multi-medium artist! I've developed skills like carpentry, crocheting, VR game development, graphic design, paint, and more! <br>
-👩🏽‍💻 I'm currently working on a portfolio website and teaching myself Web Development as a hobby! Check it out here: [Portfolio](https://zoyanashita.github.io/portfolio/)
+📝 I enjoy studying Human Computer Interaction, Computer Vision, and Digital Media! <br>
+🎨 I'm a multi-medium artist! <br>
+👩🏽‍💻 I'm currently working on a portfolio website and teaching myself Web Dev as a hobby! Check it out here: [Portfolio](https://zoyanashita.github.io/portfolio/)
  <br>
 
 # 💻 Tech Stack:
